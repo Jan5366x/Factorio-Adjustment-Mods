@@ -1,8 +1,6 @@
 # Razi Protocol - Early Foundation Adjustment
 (Not officially supported by Razi Devs Team)
 
-![Thumbnail](thumbnail.png)
-
 ## Polymer-Derived Ceramics Foundation
 
 Razi Protocol stretches the Space Age campaign across several star systems
@@ -92,4 +90,4 @@ off, please let us know.
 
 The code and locale files are under the MIT License. The graphics are derived
 from Factorio: Space Age and belong to Wube Software Ltd. See
-[licence.txt](licence.txt).
+[licence](https://github.com/Jan5366x/Factorio-Adjustment-Mods) at github.
