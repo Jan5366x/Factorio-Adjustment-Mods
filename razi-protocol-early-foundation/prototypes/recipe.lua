@@ -13,7 +13,7 @@ data:extend(
           {property = "solar-power",     min = 50,   max = 50},
           {property = "day-night-cycle", min = 10 * 60 * 60, max = 10 * 60 * 60}
         },
-        enabled = true,
+        enabled = false,
         ingredients =
         {
           {type = "item", name = "tungsten-carbide", amount = 70},

@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.2
+Date: 2026-12-07
+  Bugfixes:
+    - The recipe is now properly disabled until the Polymer-Derived Ceramics Foundation technology is researched.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 2026-12-07
   Changes:

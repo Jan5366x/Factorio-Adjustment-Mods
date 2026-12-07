@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Packs each mod folder into <folder>_<version>.zip (with the folder itself inside the
-# zip) and copies it into the local Factorio mods directory, replacing an
-# existing zip of the same name and version.
+# Packs each mod folder into build/<folder>_<version>.zip (with the folder
+# itself inside the zip). For each mod it asks whether to copy the zip into
+# the local Factorio mods directory, replacing an existing zip of the same
+# name and version. Without a terminal to ask, the zips stay in build/ only.
 #
 # Usage: ./local-deploy.sh            # deploy all mods listed in MODS
 #        ./local-deploy.sh <mod> ...  # deploy only the given mod folders
@@ -19,11 +20,6 @@ BUILD_DIR="$REPO_DIR/build"
 
 if (( $# > 0 )); then
   MODS=("$@")
-fi
-
-if [[ ! -d "$FACTORIO_MODS_DIR" ]]; then
-  echo "Factorio mods directory not found: $FACTORIO_MODS_DIR" >&2
-  exit 1
 fi
 
 mkdir -p "$BUILD_DIR"
@@ -50,8 +46,24 @@ for mod in "${MODS[@]}"; do
   # Hidden files (e.g. .DS_Store, editor folders) are left out.
   (cd "$REPO_DIR" && zip -qr "$zip_file" "$mod" -x "$mod/.*" "$mod/*/.*")
 
+  echo "Built $mod $version -> $zip_file"
+
+  if [[ ! -t 0 ]]; then
+    echo "  Not copied to the game (no terminal to ask)."
+    continue
+  fi
+  read -r -p "  Copy to $FACTORIO_MODS_DIR? [Y/n] " answer
+  if [[ -n "$answer" && ! "$answer" =~ ^[Yy]([Ee][Ss])?$ ]]; then
+    echo "  Not copied, the zip stays in $BUILD_DIR."
+    continue
+  fi
+  if [[ ! -d "$FACTORIO_MODS_DIR" ]]; then
+    echo "  Factorio mods directory not found: $FACTORIO_MODS_DIR, the zip stays in $BUILD_DIR." >&2
+    continue
+  fi
+
   cp -f "$zip_file" "$FACTORIO_MODS_DIR/$zip_name"
-  echo "Deployed $mod $version -> $FACTORIO_MODS_DIR/$zip_name"
+  echo "  Deployed -> $FACTORIO_MODS_DIR/$zip_name"
 
   # Collect other copies of the mod: unzipped folder, unversioned zip and
   # other versions (zipped or unzipped). The version pattern keeps mods whose
