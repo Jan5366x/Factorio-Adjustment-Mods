@@ -12,7 +12,13 @@ data:extend(
             recipe = "rpef-foundation",
           }
         },
-        prerequisites = {"metallurgic-science-pack", "agricultural-science-pack"},
+        prerequisites =
+        {
+          "production-science-pack",
+          "utility-science-pack",
+          "metallurgic-science-pack",
+          "carbon-fiber"
+        },
         unit =
         {
           count = 10000,

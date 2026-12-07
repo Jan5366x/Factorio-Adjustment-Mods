@@ -44,9 +44,14 @@ metallurgy supplies the frame.
   - 50 × Carbon fiber
   - 20 × Bioflux
   - 20 × Lubricant
-- **Research:** *Polymer-Derived Ceramics Foundation* requires the
-  Metallurgic and Agricultural science pack technologies and costs 10,000
-  units (60 s each) of:
+- **Research:** *Polymer-Derived Ceramics Foundation* requires
+  - Production science pack
+  - Utility science pack
+  - Metallurgic science pack
+  - Carbon fiber
+
+  These already cover every science pack below, the Biochamber and all
+  recipe ingredients. The research costs 10,000 units (60 s each) of:
   - Automation science pack
   - Logistic science pack
   - Chemical science pack

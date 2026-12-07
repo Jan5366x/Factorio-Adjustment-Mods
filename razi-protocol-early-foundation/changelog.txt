@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.0.1
+Date: 2026-12-07
+  Changes:
+    - The technology now requires Production science pack, Utility science pack, Metallurgic science pack and Carbon fiber.
+      Together they cover every science pack of the research cost as well as the Biochamber and all recipe ingredients.
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2026-12-07
   Changes:
