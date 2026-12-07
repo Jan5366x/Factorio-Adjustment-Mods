@@ -1,6 +1,6 @@
 {
 	"name": "razi-protocol-early-foundation",
-	"version": "1.0.3",
+	"version": "1.0.4",
 	"title": "Razi Protocol - Early Foundation Adjustment",
 	"author": "jan5366x",
 	"dependencies": [
@@ -8,7 +8,7 @@
       "space-age >= 2.1.0",
       "razi-protocol >= 3.6.1"
 	],
-	"description": "Adds the Polymer-Derived Ceramics Foundation: an early but expensive lava-only foundation. Grown on Gleba with bioflux and tungsten carbide, it makes the lava fields of Vulcanus buildable.",
+	"description": "Combines Gleba biotech with Vulcanus metallurgy: an organic resin chars on the lava into a load-bearing ceramic crust. Expensive, but it makes the lava fields of Vulcanus buildable.",
 	"factorio_version": "2.1",
 	"homepage": "https://github.com/Jan5366x/Factorio-Adjustment-Mods"
 }
