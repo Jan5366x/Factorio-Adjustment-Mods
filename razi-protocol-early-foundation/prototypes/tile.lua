@@ -18,6 +18,7 @@ repoint_graphics(tile.variants)
 
 tile.name = "rpef-foundation"
 tile.order = "a[artificial]-f[rpef-foundation]"
+tile.layer = 10
 tile.minable = {mining_time = 0.5, result = "rpef-foundation"}
 tile.placeable_by = nil
 tile.map_color = {70, 52, 38}

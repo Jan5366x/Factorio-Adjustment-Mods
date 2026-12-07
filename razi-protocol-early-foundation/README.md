@@ -44,8 +44,17 @@ metallurgy supplies the frame.
   - 50 × Carbon fiber
   - 20 × Bioflux
   - 20 × Lubricant
-- **Research:** *Polymer-Derived Ceramics Foundation* needs Metallurgic and
-  Agricultural science packs (10,000 units, 60 s each).
+- **Research:** *Polymer-Derived Ceramics Foundation* requires the
+  Metallurgic and Agricultural science pack technologies and costs 10,000
+  units (60 s each) of:
+  - Automation science pack
+  - Logistic science pack
+  - Chemical science pack
+  - Production science pack
+  - Utility science pack
+  - Space science pack
+  - Metallurgic science pack
+  - Agricultural science pack
 - **Different ground:** walking speed ×0.8 and higher vehicle friction. It's
   a crust on top of lava, not a highway.
 
@@ -60,18 +69,19 @@ Available in English, Chinese (Simplified and Traditional), Czech, German,
 Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish,
 Ukrainian and Vietnamese.
 
-All translations except English and German are machine translated and not reviewed. If you spot a wrong
-term, awkward wording or a missing translation, corrections and feedback are
-very welcome. Please open an issue or leave a message on the mod portal
+All translations except English and German are machine translated and not
+reviewed. If you spot a wrong term, awkward wording or a missing translation,
+corrections and feedback are very welcome. Please open an issue or leave a message on the mod portal
 discussion page.
 
 ## AI Notice
 
 This is a small adjustment mod that started as a tweak for our own
 playthrough. It's shared here in case it's useful to anyone else playing Razi
-Protocol. Since it's a small hobby project, AI tools were used heavily for the code, the texts, the
-translations and the graphics edits. Everything technical relevant was reviewed and tested in
-game, but if something looks off, please let us know.
+Protocol. Since it's a small hobby project, AI tools were used heavily for
+the code, the texts, the translations and the graphics edits. Everything
+technically relevant was reviewed and tested in game, but if something looks
+off, please let us know.
 
 ## License
 
