@@ -4,12 +4,19 @@ data:extend(
         type = "recipe",
         name = "rpef-foundation",
         categories = {"organic"}, -- biochamber
+        -- Gleba only: pressure 2000 alone is shared with modded planets
+        -- (e.g. Tellus, Ferrum), magnetic-field 25 is unique to Gleba.
         surface_conditions =
         {
           {
             property = "pressure",
             min = 2000,
             max = 2000
+          },
+          {
+            property = "magnetic-field",
+            min = 25,
+            max = 25
           }
         },
         enabled = true,

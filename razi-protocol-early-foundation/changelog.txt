@@ -1,0 +1,8 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-07
+  Changes:
+    - Added all required files
+  Locale:
+    - Added ai generated translations (feedback and corrections are very welcome)
+
