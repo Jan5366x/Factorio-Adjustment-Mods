@@ -21,7 +21,7 @@ data:extend(
         },
         unit =
         {
-          count = 10000,
+          count = 7000,
           ingredients =
           {
             {"automation-science-pack", 1},
